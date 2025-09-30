@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surprise for You ❤️</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    #surprise {
+      display: none;
+      margin-top: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    img {
+      max-width: 250px;
+      border-radius: 15px;
+      margin: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    input[type=text] {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #ff4d6d;
+      color: white;
+      border-radius: 8px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e63950;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .note {
+      font-size: 1.2em;
+      margin-top: 20px;
+      color: #444;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 A Little Surprise for You 💖</h1>
+  <p>Enter the secret code to unlock:</p>
+  <input type="text" id="code" placeholder="Enter code...">
+  <button onclick="checkCode()">Open</button>
+
+  <div id="surprise">
+    <h2>My Love 💕</h2>
+    <div class="note">
+      Thank you for coming into my life and filling it with so much happiness. Every moment with you feels like a blessing, and I’m endlessly grateful for the love you give me so beautifully and wholeheartedly.<br><br>
+      You make my world brighter, my heart warmer, and my soul calmer. Thank you for being you, and for loving me the way you do.<br><br>
+      Forever yours,<br>
+      <strong>Saumil</strong>
+    </div>
+    <div>
+      <img src="first-photo.jpg" alt="Her Photo 1">
+      <img src="second-photo.jpg" alt="Her Photo 2">
+    </div>
+  </div>
+
+  <script>
+    function checkCode() {
+      const code = document.getElementById('code').value.toLowerCase();
+      if(code === 'saumil') {
+        document.getElementById('surprise').style.display = 'block';
+      } else {
+        alert('Oops! Wrong code, try again ❤️');
+      }
+    }
+  </script>
+</body>
+</html>
